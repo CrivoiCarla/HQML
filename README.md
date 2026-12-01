@@ -8,7 +8,7 @@ This repository contains the official implementation of the paper:
 
 If you use this code in your research, please cite the corresponding paper:
 
-Carla Crivoi and Radu Tudor Ionescu. "Machine unlearning in the era of quantum machine learning: an empirical study." In International Conference on Pattern Recognition, pp. 31-47. Cham: Springer Nature Switzerland, 2026.
+Andrei-Alexandru Bunea, Dan-Matei Popovici, and Radu Tudor Ionescu. "SegMate: Asymmetric Attention-Based Lightweight Architecture for Efficient Multi-Organ Segmentation." In Proceedings of IEEE Big Data, 2026.
 
 ```
 @inproceedings{crivoi2026machine,

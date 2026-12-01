@@ -1,8 +1,27 @@
+# Machine Unlearning in the Era of Quantum Machine Learning: An Empirical Study (ICPR 2026) - official repo
+
 This repository contains the official implementation of the paper:
 
-**Machine Unlearning in the Era of Quantum Machine Learning: An Empirical Study**
+**Machine Unlearning in the Era of Quantum Machine Learning: An Empirical Study**, accepted at the 28th International Conference on Pattern Recognition (ICPR 2026).
 
-**Accepted at the 28th International Conference on Pattern Recognition (ICPR 2026).**
+## Citation
+
+If you use this code in your research, please cite the corresponding paper:
+
+Carla Crivoi and Radu Tudor Ionescu. "Machine unlearning in the era of quantum machine learning: an empirical study." In International Conference on Pattern Recognition, pp. 31-47. Cham: Springer Nature Switzerland, 2026.
+
+```
+@inproceedings{crivoi2026machine,
+  title={Machine unlearning in the era of quantum machine learning: an empirical study},
+  author={Crivoi, Carla and Ionescu, Radu Tudor},
+  booktitle={Proceedings of the International Conference on Pattern Recognition (ICPR)},
+  pages={31--47},
+  year={2026},
+  organization={Springer}
+}
+```
+
+## Brief Description
 
 We present the first comprehensive empirical study of machine unlearning (MU) in hybrid quantum-classical neural networks. Although MU has been extensively investigated in classical deep learning, its behavior in variational quantum circuits (VQCs) and quantum-augmented architectures remains largely unexplored.
 
